@@ -19,14 +19,14 @@ My work combines an IT background with years of experience creating and maintain
 
 ## Selected projects
 
-### [TS Agents Skills](https://github.com/Tiagocxs1/tsagents-skills)
-A curated and adapted collection of reusable skills, workflows and resources for the TS Digitais ecosystem. The repository also documents selected upstream open-source projects and their origins.
+### [TS Rich Article Editor](https://github.com/Tiagocxs1/ts-rich-article-editor)
+A reusable React and TipTap rich-text editor for content publishing across websites. MIT licensed, with documented installation and usage.
 
 ### [TS Agents](https://github.com/Tiagocxs1/tsagents)
 An organized ecosystem of AI agents, skills and commands, structured into specialized squads for practical workflows.
 
-### [TS Rich Article Editor](https://github.com/Tiagocxs1/ts-rich-article-editor)
-A reusable React and TipTap rich-text editor for content publishing across websites. MIT licensed, with documented installation and usage.
+### [TS Agents Skills](https://github.com/Tiagocxs1/tsagents-skills)
+A curated and adapted collection of reusable skills, workflows and resources for the TS Digitais ecosystem. The repository also documents selected upstream open-source projects and their origins.
 
 ## Tools & platforms
 
